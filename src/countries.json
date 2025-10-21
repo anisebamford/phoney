@@ -1,195 +1,787 @@
-["Afghanistan",
-"Albania",
-"Algeria",
-"Andorra",
-"Angola",
-"Antigua and Barbuda",
-"Argentina",
-"Armenia",
-"Australia",
-"Austria",
-"Azerbaijan",
-"Bahamas",
-"Bahrain",
-"Bangladesh",
-"Barbados",
-"Belarus",
-"Belgium",
-"Belize",
-"Benin",
-"Bhutan",
-"Bolivia",
-"Bosnia and Herzegovina",
-"Botswana",
-"Brazil",
-"Brunei",
-"Bulgaria",
-"Burkina Faso",
-"Burundi",
-"Cabo Verde",
-"Cambodia",
-"Cameroon",
-"Canada",
-"Central African Republic",
-"Chad",
-"Chile",
-"China",
-"Colombia",
-"Comoros",
-"Congo (Congo-Brazzaville)",
-"Costa Rica",
-"Côte d'Ivoire",
-"Croatia",
-"Cuba",
-"Cyprus",
-"Czechia (Czech Republic)",
-"Democratic Republic of the Congo",
-"Denmark",
-"Djibouti",
-"Dominica",
-"Dominican Republic",
-"Ecuador",
-"Egypt",
-"El Salvador",
-"Equatorial Guinea",
-"Eritrea",
-"Estonia",
-"Eswatini (fmr. \\"\\"Swaziland\\"\\")",
-"Ethiopia",
-"Fiji",
-"Finland",
-"France",
-"Gabon",
-"Gambia",
-"Georgia",
-"Germany",
-"Ghana",
-"Greece",
-"Grenada",
-"Guatemala",
-"Guinea",
-"Guinea-Bissau",
-"Guyana",
-"Haiti",
-"Holy See",
-"Honduras",
-"Hungary",
-"Iceland",
-"India",
-"Indonesia",
-"Iran",
-"Iraq",
-"Ireland",
-"Israel",
-"Italy",
-"Jamaica",
-"Japan",
-"Jordan",
-"Kazakhstan",
-"Kenya",
-"Kiribati",
-"Kuwait",
-"Kyrgyzstan",
-"Laos",
-"Latvia",
-"Lebanon",
-"Lesotho",
-"Liberia",
-"Libya",
-"Liechtenstein",
-"Lithuania",
-"Luxembourg",
-"Madagascar",
-"Malawi",
-"Malaysia",
-"Maldives",
-"Mali",
-"Malta",
-"Marshall Islands",
-"Mauritania",
-"Mauritius",
-"Mexico",
-"Micronesia",
-"Moldova",
-"Monaco",
-"Mongolia",
-"Montenegro",
-"Morocco",
-"Mozambique",
-"Myanmar (formerly Burma)",
-"Namibia",
-"Nauru",
-"Nepal",
-"Netherlands",
-"New Zealand",
-"Nicaragua",
-"Niger",
-"Nigeria",
-"North Korea",
-"North Macedonia",
-"Norway",
-"Oman",
-"Pakistan",
-"Palau",
-"Palestine State",
-"Panama",
-"Papua New Guinea",
-"Paraguay",
-"Peru",
-"Philippines",
-"Poland",
-"Portugal",
-"Qatar",
-"Romania",
-"Russia",
-"Rwanda",
-"Saint Kitts and Nevis",
-"Saint Lucia",
-"Saint Vincent and the Grenadines",
-"Samoa",
-"San Marino",
-"Sao Tome and Principe",
-"Saudi Arabia",
-"Senegal",
-"Serbia",
-"Seychelles",
-"Sierra Leone",
-"Singapore",
-"Slovakia",
-"Slovenia",
-"Solomon Islands",
-"Somalia",
-"South Africa",
-"South Korea",
-"South Sudan",
-"Spain",
-"Sri Lanka",
-"Sudan",
-"Suriname",
-"Sweden",
-"Switzerland",
-"Syria",
-"Tajikistan",
-"Tanzania",
-"Thailand",
-"Timor-Leste",
-"Togo",
-"Tonga",
-"Trinidad and Tobago",
-"Tunisia",
-"Turkey",
-"Turkmenistan",
-"Tuvalu",
-"Uganda",
-"Ukraine",
-"United Arab Emirates",
-"United Kingdom",
-"United States of America",
-"Uruguay",
-"Uzbekistan",
-"Vanuatu",
-"Venezuela",
-"Vietnam",
-"Yemen",
-"Zambia",
-"Zimbabwe"]`
+{
+  "Afghanistan": {
+    "code": 93,
+    "pattern": "d{2} d{3} d{4}"
+  },
+  "Albania": {
+    "code": 355,
+    "pattern": "d{2} d{3} d{4}"
+  },
+  "Algeria": {
+    "code": 213,
+    "pattern": "d{2,3} d{2} d{2} d{2}"
+  },
+  "Andorra": {
+    "code": 376,
+    "pattern": "d{3} d{3}"
+  },
+  "Angola": {
+    "code": 244,
+    "pattern": "d{3} d{3} d{3}"
+  },
+  "Antigua and Barbuda": {
+    "code": 1,
+    "pattern": "(d{3}) d{3}-d{4}"
+  },
+  "Argentina": {
+    "code": 54,
+    "pattern": "d{2} d{5}-d{5}"
+  },
+  "Armenia": {
+    "code": 374,
+    "pattern": "d{2} d{6}"
+  },
+  "Australia": {
+    "code": 61,
+    "pattern": "d d{4} d{4}"
+  },
+  "Austria": {
+    "code": 420,
+    "pattern": "d{3} d{3} d{3}",
+    "@todo": "I found so many different phone formats. Idk what Austria is doing."
+  },
+  "Azerbaijan": {
+    "code": 994,
+    "pattern": "d{2} d{3} d{2} d{2}"
+  },
+  "Bahamas": {
+    "code": 1,
+    "pattern": "d{3}-d{3}-d{4}"
+  },
+  "Bahrain": {
+    "code": 973,
+    "pattern": "d{4} d{4}"
+  },
+  "Bangladesh": {
+    "code": 880,
+    "pattern": "d{4}-d{6}"
+  },
+  "Barbados": {
+    "code": 1,
+    "pattern": "d{3}-d{3}-d{4}"
+  },
+  "Belarus": {
+    "code": 375,
+    "pattern": "d{2} d{3}-d{2}-d{2}"
+  },
+  "Belgium": {
+    "code": 32,
+    "pattern": "d{2,3} d{2} d{2} d{2}",
+    "@todo": "verify"
+  },
+  "Belize": {
+    "code": 501,
+    "pattern": "d{3}-d{4}"
+  },
+  "Benin": {
+    "code": 229,
+    "pattern": "d{2} d{2} d{2} d{2} d{2}"
+  },
+  "Bhutan": {
+    "code": 975,
+    "pattern": "d{2} d{2} d{2} d{2}",
+    "@todo": "if 7 digits d d{3} d{3}"
+  },
+  "Bolivia": {
+    "code": 591,
+    "pattern": "d d{7,}"
+  },
+  "Bosnia and Herzegovina": {
+    "code": 387,
+    "pattern": "d{2} d{3}-d{3}"
+  },
+  "Botswana": {
+    "code": 267,
+    "pattern": "d{3} d{4}"
+  },
+  "Brazil": {
+    "code": 55,
+    "pattern": "d{2} d{4}-d{4}"
+  },
+  "Brunei": {
+    "code": 673,
+    "pattern": "d{3} d{4}"
+  },
+  "Bulgaria": {
+    "code": 359,
+    "pattern": "d{2} d{3} d{3}"
+  },
+  "Burkina Faso": {
+    "code": 226,
+    "pattern": "d{2} d{2} d{2} d{2}"
+  },
+  "Burundi": {
+    "code": 257,
+    "pattern": "d{2} d{2} d{2} d{2}"
+  },
+  "Cabo Verde": {
+    "code": 238,
+    "pattern": "d{3} d{2} d{2}"
+  },
+  "Cambodia": {
+    "code": 855,
+    "pattern": "d{2} d{3} d{3}"
+  },
+  "Cameroon": {
+    "code": 237,
+    "pattern": "d d{2} d{2} d{2} d{2}"
+  },
+  "Canada": {
+    "code": 1,
+    "pattern": "d{3}-d{3}-d{3}"
+  },
+  "Central African Republic": {
+    "code": 236,
+    "pattern": "d{2} d{2} d{2} d{2}"
+  },
+  "Chad": {
+    "code": 237,
+    "pattern": "d d{2} d{2} d{2} d{2}"
+  },
+  "Chile": {
+    "code": 56,
+    "pattern": "d d{4} d{4}"
+  },
+  "China": {
+    "code": 86,
+    "pattern": "d{2} d{4} d{4}"
+  },
+  "Colombia": {
+    "code": 57,
+    "pattern": "d{3} d{7}"
+  },
+  "Comoros": {
+    "code": 269,
+    "pattern": "d{3} d{2} d{2}"
+  },
+  "Republic of the Congo": {
+    "code": 242,
+    "pattern": "d{2} d{3} d{4}"
+  },
+  "Costa Rica": {
+    "code": 506,
+    "pattern": "d{4} d{4}"
+  },
+  "Côte d'Ivoire": {
+    "code": 225,
+    "pattern": "d{2} d{2} d d{5}"
+  },
+  "Croatia": {
+    "code": 385,
+    "pattern": "d{2} d{3} d{3}",
+    "@todo": "also seen: d d{4} d{3}"
+  },
+  "Cuba": {
+    "code": 53,
+    "pattern": "d d{7}"
+  },
+  "Cyprus": {
+    "code": 357,
+    "pattern": "d{2} d{6}"
+  },
+  "Czechia": {
+    "code": 420,
+    "pattern": "d{3} d{3} d{3}"
+  },
+  "Democratic Republic of the Congo": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Denmark": {
+    "code": 243,
+    "pattern": "d{3} d{3} d{3}"
+  },
+  "Djibouti": {
+    "code": 253,
+    "pattern": "d{2} d{2} d{2} d{2}"
+  },
+  "Dominica": {
+    "code": 1,
+    "pattern": "d{3}-d{3}-d{4}"
+  },
+  "Dominican Republic": {
+    "code": 1,
+    "pattern": "d{3}-d{3}-d{4}"
+  },
+  "Ecuador": {
+    "code": 57,
+    "pattern": "d d{3} d{4}",
+    "@todo": "a lot of variation. Research further"
+  },
+  "Egypt": {
+    "code": 20,
+    "pattern": "d{2} d{7}"
+  },
+  "El Salvador": {
+    "code": 503,
+    "pattern": "d{4} d{4}"
+  },
+  "Equatorial Guinea": {
+    "code": 240,
+    "pattern": "d{3} d{3} d{3}"
+  },
+  "Eritrea": {
+    "code": 291,
+    "pattern": "d d{3} d{3}"
+  },
+  "Estonia": {
+    "code": 372,
+    "pattern": "d{3} d{4}"
+  },
+  "Eswatini": {
+    "code": 268,
+    "pattern": "d{4} d{4}"
+  },
+  "Ethiopia": {
+    "code": 251,
+    "pattern": "d{2} d{3} d{4}"
+  },
+  "Fiji": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Finland": {
+    "code": 0,
+    "pattern": ""
+  },
+  "France": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Gabon": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Gambia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Georgia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Germany": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Ghana": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Greece": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Grenada": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Guatemala": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Guinea": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Guinea-Bissau": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Guyana": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Haiti": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Holy See": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Honduras": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Hungary": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Iceland": {
+    "code": 0,
+    "pattern": ""
+  },
+  "India": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Indonesia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Iran": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Iraq": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Ireland": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Israel": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Italy": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Jamaica": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Japan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Jordan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Kazakhstan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Kenya": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Kiribati": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Kuwait": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Kyrgyzstan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Laos": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Latvia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Lebanon": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Lesotho": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Liberia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Libya": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Liechtenstein": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Lithuania": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Luxembourg": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Madagascar": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Malawi": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Malaysia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Maldives": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Mali": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Malta": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Marshall Islands": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Mauritania": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Mauritius": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Mexico": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Micronesia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Moldova": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Monaco": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Mongolia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Montenegro": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Morocco": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Mozambique": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Myanmar (formerly Burma)": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Namibia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Nauru": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Nepal": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Netherlands": {
+    "code": 0,
+    "pattern": ""
+  },
+  "New Zealand": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Nicaragua": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Niger": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Nigeria": {
+    "code": 0,
+    "pattern": ""
+  },
+  "North Korea": {
+    "code": 0,
+    "pattern": ""
+  },
+  "North Macedonia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Norway": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Oman": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Pakistan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Palau": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Palestine State": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Panama": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Papua New Guinea": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Paraguay": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Peru": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Philippines": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Poland": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Portugal": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Qatar": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Romania": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Russia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Rwanda": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Saint Kitts and Nevis": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Saint Lucia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Saint Vincent and the Grenadines": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Samoa": {
+    "code": 0,
+    "pattern": ""
+  },
+  "San Marino": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Sao Tome and Principe": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Saudi Arabia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Senegal": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Serbia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Seychelles": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Sierra Leone": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Singapore": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Slovakia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Slovenia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Solomon Islands": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Somalia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "South Africa": {
+    "code": 0,
+    "pattern": ""
+  },
+  "South Korea": {
+    "code": 0,
+    "pattern": ""
+  },
+  "South Sudan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Spain": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Sri Lanka": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Sudan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Suriname": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Sweden": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Switzerland": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Syria": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Tajikistan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Tanzania": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Thailand": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Timor-Leste": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Togo": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Tonga": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Trinidad and Tobago": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Tunisia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Turkey": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Turkmenistan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Tuvalu": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Uganda": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Ukraine": {
+    "code": 0,
+    "pattern": ""
+  },
+  "United Arab Emirates": {
+    "code": 0,
+    "pattern": ""
+  },
+  "United Kingdom": {
+    "code": 0,
+    "pattern": ""
+  },
+  "United States of America": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Uruguay": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Uzbekistan": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Vanuatu": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Venezuela": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Vietnam": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Yemen": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Zambia": {
+    "code": 0,
+    "pattern": ""
+  },
+  "Zimbabwe": {
+    "code": 0,
+    "pattern": ""
+  }
+}
