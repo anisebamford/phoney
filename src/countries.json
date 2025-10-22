@@ -237,120 +237,122 @@
     "pattern": "d{2} d{3} d{4}"
   },
   "Fiji": {
-    "code": 0,
-    "pattern": ""
+    "code": 679,
+    "pattern": "d{3} d{4}"
   },
   "Finland": {
-    "code": 0,
-    "pattern": ""
+    "code": 378,
+    "pattern": "d{2} d{6,}"
   },
   "France": {
-    "code": 0,
-    "pattern": ""
+    "code": 33,
+    "pattern": "d d{2} d{2} d{2} d{2}"
   },
   "Gabon": {
-    "code": 0,
-    "pattern": ""
+    "code": 241,
+    "pattern": "d{2} d{2} d{2} d{2}"
   },
   "Gambia": {
-    "code": 0,
-    "pattern": ""
+    "code": 220,
+    "pattern": "d{3} d{4}"
   },
   "Georgia": {
-    "code": 0,
-    "pattern": ""
+    "code": 995,
+    "pattern": "d{2} d{3} d{2} d{2}"
   },
   "Germany": {
-    "code": 0,
-    "pattern": ""
+    "code": 49,
+    "pattern": "d{2} d{5,}"
   },
   "Ghana": {
-    "code": 0,
-    "pattern": ""
+    "code": 233,
+    "pattern": "d{2} d{3} d{4}"
   },
   "Greece": {
-    "code": 0,
-    "pattern": ""
+    "code": 30,
+    "pattern": "d{4} d{6}"
   },
   "Grenada": {
-    "code": 0,
-    "pattern": ""
+    "code": 1,
+    "pattern": "d{3}-d{3}-d{4}"
   },
   "Guatemala": {
-    "code": 0,
-    "pattern": ""
+    "code": 502,
+    "pattern": "d{4} d{4}"
   },
   "Guinea": {
-    "code": 0,
-    "pattern": ""
+    "code": 224,
+    "pattern": "d{3} d{2} d{2} d{2}"
   },
   "Guinea-Bissau": {
-    "code": 0,
-    "pattern": ""
+    "code": 245,
+    "pattern": "d{3} d{3} d{3}"
   },
   "Guyana": {
-    "code": 0,
-    "pattern": ""
+    "code": 592,
+    "pattern": "d{3} d{4}"
   },
   "Haiti": {
-    "code": 0,
-    "pattern": ""
+    "code": 509,
+    "pattern": "d{2} d{2} d{4}"
   },
   "Holy See": {
     "code": 0,
-    "pattern": ""
+    "pattern": "",
+    "@todo": "they don't have hotel. figure out another thing."
   },
   "Honduras": {
-    "code": 0,
-    "pattern": ""
+    "code": 504,
+    "pattern": "d{4}-d{4}"
   },
   "Hungary": {
-    "code": 0,
-    "pattern": ""
+    "code": 36,
+    "pattern": "d{2} d{3} d{3}"
   },
   "Iceland": {
-    "code": 0,
-    "pattern": ""
+    "code": 354,
+    "pattern": "d{3} d{4}"
   },
   "India": {
-    "code": 0,
-    "pattern": ""
+    "code": 91,
+    "pattern": "d{2} d{4} d{4}"
   },
   "Indonesia": {
-    "code": 0,
-    "pattern": ""
+    "code": 62,
+    "pattern": "d{2} d{8}"
   },
   "Iran": {
-    "code": 0,
-    "pattern": ""
+    "code": 98,
+    "pattern": "d{2} d{4} d{4}",
+    "@todo": "Also seen d{2} d{6}"
   },
   "Iraq": {
-    "code": 0,
-    "pattern": ""
+    "code": 964,
+    "pattern": "d{2,3} d{3} d{4}"
   },
   "Ireland": {
-    "code": 0,
-    "pattern": ""
+    "code": 353,
+    "pattern": "d{2} d{3} d{4}"
   },
   "Israel": {
-    "code": 0,
-    "pattern": ""
+    "code": 972,
+    "pattern": "d{1,2}-d{3}-d{4}"
   },
   "Italy": {
-    "code": 0,
-    "pattern": ""
+    "code": 39,
+    "pattern": "d{2,3} d{3} d{4}"
   },
   "Jamaica": {
-    "code": 0,
-    "pattern": ""
+    "code": 1,
+    "pattern": "d{3}-d{3}-d{4}"
   },
   "Japan": {
-    "code": 0,
-    "pattern": ""
+    "code": 81,
+    "pattern": "d-d{4}-d{4}"
   },
   "Jordan": {
-    "code": 0,
-    "pattern": ""
+    "code": 962,
+    "pattern": "d d{3} d{4}"
   },
   "Kazakhstan": {
     "code": 0,
